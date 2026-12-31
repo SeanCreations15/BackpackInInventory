@@ -1,7 +1,7 @@
 plugins {
     id 'java-library'
     id 'idea'
-    id 'net.neoforged.moddev' version '1.0.14'
+    id 'net.neoforged.moddev' version '1.0.24'
 }
 
 version = "${minecraft_version}-${mod_version}"
@@ -67,11 +67,11 @@ dependencies {
     implementation('curse.maven:sophisticated-backpacks-422301:8687841') { transitive = false }
     compileOnly('curse.maven:trashslot-235577:8163135') { transitive = false }
     compileOnly('curse.maven:sophisticated-storage-619320:8687896') { transitive = false }
-    compileOnly 'top.theillusivec4.curios:curios-neoforge:9.5.1+1.21.1'
-    compileOnly 'mezz.jei:jei-1.21.1-neoforge:19.44.0.403'
+    compileOnly 'top.theillusivec4.curios:curios-neoforge:9.6.1+1.21.1'
+    compileOnly 'mezz.jei:jei-1.21.1-neoforge:19.76.1.484'
 
-    testImplementation 'org.junit.jupiter:junit-jupiter-api:5.11.4'
-    testRuntimeOnly 'org.junit.jupiter:junit-jupiter-engine:5.11.4'
+    testImplementation 'org.junit.jupiter:junit-jupiter-api:5.14.5'
+    testRuntimeOnly 'org.junit.jupiter:junit-jupiter-engine:5.14.5'
     if (providers.gradleProperty('testStorage').isPresent()) {
         testRuntimeOnly('curse.maven:sophisticated-storage-619320:8687896') { transitive = false }
     }
