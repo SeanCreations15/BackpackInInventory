@@ -25,7 +25,10 @@ repositories {
     }
     maven {
         url = 'https://maven.blamejared.com/'
-        content { includeGroup 'mezz.jei' }
+        content {
+            includeGroup 'mezz.jei'
+            includeModule 'net.mezzdev.config', 'mezz_config-1.21.1-config-api'
+        }
     }
 }
 
